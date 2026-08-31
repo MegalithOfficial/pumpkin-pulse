@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="pumpkin-pulse logo" width="160">
+</p>
+
 # pumpkin-pulse
 
 `pumpkin-pulse` provides performance monitoring and recordings for
